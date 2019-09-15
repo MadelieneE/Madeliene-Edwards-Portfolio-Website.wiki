@@ -1,20 +1,20 @@
-Research (Business)
+# Research (Business)
 
 
-Persona (future clients/business)
-
-
-
-Competitive Research
+# Persona (future clients/business)
 
 
 
-SEO/Keyword Research 
+# Competitive Research
 
 
-Navigation/Map
+
+# SEO/Keyword Research 
 
 
-Site Architecture 
+# Navigation/Map
+
+
+# Site Architecture 
 
 
