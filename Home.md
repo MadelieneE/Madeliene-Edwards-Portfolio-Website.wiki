@@ -1,12 +1,12 @@
 Welcome to the Madeliene-Edwards-Portfolio-Website wiki!
 
 
-Contents
+# Contents
 
-# Research
-_* Research (Business)_
-_* Persona (future clients/business)_
-_* Competitive Research_
-_* SEO/Keyword Research_
-_* Navigation/Map_
-_* Site Architecture_
+## Research
+__* Research (Business)__
+__* Persona (future clients/business)__
+__* Competitive Research__
+__* SEO/Keyword Research__
+__* Navigation/Map__
+__* Site Architecture__
